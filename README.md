@@ -22,10 +22,10 @@ git clone https://github.com/vedshukla25/ml_monitoring_dashboard.git
 
 cd ml_monitoring_dashboard
 
-*Install dependencies*
+#Install dependencies
 
 pip install -r requirements.txt
 
-*Run the dashboard*
+#Run the dashboard
 
 streamlit run app.py
